@@ -1,0 +1,74 @@
+[
+  {
+    "id": "1",
+    "title": "Forest Focus",
+    "tag": "Focus",
+    "duration": 120,
+    "durationLabel": "2 min",
+    "description": "Immerse yourself in a lush forest soundscape designed to sharpen concentration. Layered birdsong and gentle rustling leaves create the perfect backdrop for deep work.",
+    "imageUrl": "https://images.unsplash.com/photo-1448375240586-882707db888b?w=800",
+    "sensoryRecipe": ["Breeze", "Warm Light", "Binaural", "Soft Rain"],
+    "audioAsset": "assets/audio/ambient_loop.mp3",
+    "color": "#2D5016"
+  },
+  {
+    "id": "2",
+    "title": "Ocean Drift",
+    "tag": "Calm",
+    "duration": 180,
+    "durationLabel": "3 min",
+    "description": "Let the rhythmic pull of ocean waves dissolve tension and guide you into a state of effortless calm. Perfect for unwinding after a long day.",
+    "imageUrl": "https://images.unsplash.com/photo-1505118380757-91f5f5632de0?w=800",
+    "sensoryRecipe": ["Mist", "Cool Breeze", "Wave Pulse", "Binaural"],
+    "audioAsset": "assets/audio/ambient_loop.mp3",
+    "color": "#0E4D6E"
+  },
+  {
+    "id": "3",
+    "title": "Deep Sleep",
+    "tag": "Sleep",
+    "duration": 90,
+    "durationLabel": "1.5 min",
+    "description": "Drift into restful sleep with carefully tuned delta frequencies layered beneath soft ambient tones. Engineered for sleep onset.",
+    "imageUrl": "https://images.unsplash.com/photo-1419242902214-272b3f66ee7a?w=800",
+    "sensoryRecipe": ["Warm Light", "Soft Rain", "Delta Waves", "Mist"],
+    "audioAsset": "assets/audio/ambient_loop.mp3",
+    "color": "#1A1040"
+  },
+  {
+    "id": "4",
+    "title": "Morning Reset",
+    "tag": "Reset",
+    "duration": 150,
+    "durationLabel": "2.5 min",
+    "description": "Begin your day with clarity. A gentle sonic palette that transitions from stillness to soft activation — designed to open your awareness without overwhelm.",
+    "imageUrl": "https://images.unsplash.com/photo-1500534314209-a25ddb2bd429?w=800",
+    "sensoryRecipe": ["Breeze", "Warm Light", "Bird Song", "Alpha Waves"],
+    "audioAsset": "assets/audio/ambient_loop.mp3",
+    "color": "#8B4513"
+  },
+  {
+    "id": "5",
+    "title": "Rain Study",
+    "tag": "Focus",
+    "duration": 120,
+    "durationLabel": "2 min",
+    "description": "Steady rain on a quiet afternoon. This ambience uses pink noise principles to mask distractions and keep you anchored in the present moment.",
+    "imageUrl": "https://images.unsplash.com/photo-1428592953211-077101b2021b?w=800",
+    "sensoryRecipe": ["Soft Rain", "Mist", "Binaural", "Cool Air"],
+    "audioAsset": "assets/audio/ambient_loop.mp3",
+    "color": "#2C3E50"
+  },
+  {
+    "id": "6",
+    "title": "Twilight Wind",
+    "tag": "Calm",
+    "duration": 180,
+    "durationLabel": "3 min",
+    "description": "The hour between day and night, when everything slows. Gentle wind through open fields carries a sense of spacious peace.",
+    "imageUrl": "https://images.unsplash.com/photo-1506905925346-21bda4d32df4?w=800",
+    "sensoryRecipe": ["Breeze", "Theta Waves", "Soft Glow", "Mist"],
+    "audioAsset": "assets/audio/ambient_loop.mp3",
+    "color": "#4A235A"
+  }
+]
